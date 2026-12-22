@@ -43,9 +43,9 @@ export default function ContactPage() {
                 <span><small>Call our office</small><strong>+971 58 276 1810</strong></span>
                 <ArrowUpRight size={16} />
               </a>
-              <a href="mailto:babeprince88@gmail.com" className="contact-detail">
+              <a href="mailto:info@afriworld.group" className="contact-detail">
                 <span className="contact-detail-icon"><Mail size={18} /></span>
-                <span><small>General enquiries</small><strong>babeprince88@gmail.com</strong></span>
+                <span><small>General enquiries</small><strong>info@afriworld.group</strong></span>
                 <ArrowUpRight size={16} />
               </a>
               <div className="contact-detail">

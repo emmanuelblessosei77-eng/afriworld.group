@@ -44,9 +44,9 @@ export function HomeHeroSlideshow() {
         <motion.div
           key={slide.src}
           className="hero-slide"
-          initial={reduceMotion ? false : { opacity: 0, x: 26 }}
-          animate={{ opacity: 1, x: 0 }}
-          exit={reduceMotion ? { opacity: 0 } : { opacity: 0, x: -26 }}
+          initial={reduceMotion ? false : { opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
           transition={{ duration: reduceMotion ? 0 : 0.9, ease: [0.22, 1, 0.36, 1] }}
         >
           <Image

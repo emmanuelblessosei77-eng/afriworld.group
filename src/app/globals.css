@@ -4309,7 +4309,7 @@ h2 em {
   body {
     width: 100%;
     max-width: 100%;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   body {
@@ -4328,12 +4328,71 @@ h2 em {
 
   #main-content,
   main {
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   .shell,
   .container-xl {
     min-width: 0;
+    max-width: 100%;
+  }
+
+  .row,
+  .grid,
+  [class*="grid"] {
+    min-width: 0;
+  }
+
+  .row > *,
+  .grid > *,
+  [class*="grid"] > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .topline-inner,
+  .nav-inner,
+  .brand-lockup,
+  .footer-main,
+  .footer-bottom,
+  .hero-grid,
+  .hero-actions,
+  .section-heading-row,
+  .form-grid,
+  .form-submit-row,
+  .leadership-card,
+  .partnership-card {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .brand-banner,
+  .brand-affiliate-frame,
+  .primary-nav,
+  .hero-actions .button,
+  .form-submit-row .button,
+  .footer-intro,
+  .footer-column,
+  .contact-detail,
+  .contact-form-panel,
+  .button,
+  .brand-lockup,
+  .menu-toggle {
+    max-width: 100%;
+  }
+
+  .topline-inner {
+    overflow: hidden;
+  }
+
+  .topline-inner > span,
+  .topline-inner > a,
+  .brand-affiliation,
+  .contact-detail strong,
+  .footer-contact,
+  .footer-contact a {
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
 
   .hub-orbit {
@@ -4348,5 +4407,46 @@ h2 em {
 
   .row {
     --bs-gutter-x: 1rem;
+  }
+
+  .value-card:active,
+  .value-card:focus-visible,
+  .service-card:active,
+  .service-card:focus-visible,
+  .audience-card:active,
+  .audience-card:focus-visible,
+  .approach-step-inner:active,
+  .approach-step-inner:focus-visible,
+  .leadership-card:active,
+  .leadership-card:focus-visible,
+  .gallery-item:active,
+  .gallery-item:focus-visible {
+    border-color: #c5aa5b;
+    box-shadow: 0 12px 30px rgb(11 25 44 / 10%);
+  }
+
+  .gallery-item:active .gallery-image > img,
+  .gallery-item:focus-visible .gallery-image > img {
+    transform: scale(1.025);
+  }
+
+  .gallery-item:active .gallery-open,
+  .gallery-item:focus-visible .gallery-open {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .gallery-close:active,
+  .gallery-close:focus-visible {
+    border-color: var(--gold-light);
+    background: var(--gold-light);
+    color: var(--navy);
+  }
+
+  .gallery-filter:active,
+  .gallery-filter:focus-visible {
+    border-color: var(--navy);
+    background: var(--navy);
+    color: #fff;
   }
 }

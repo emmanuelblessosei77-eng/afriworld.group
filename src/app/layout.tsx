@@ -35,7 +35,7 @@ const organizationStructuredData = {
   "@type": "Organization",
   name: "Global AfriWorld Trade Advisory Group",
   alternateName: "GATAG",
-  email: "babeprince88@gmail.com",
+  email: "info@afriworld.group",
   telephone: "+971582761810",
   address: {
     "@type": "PostalAddress",

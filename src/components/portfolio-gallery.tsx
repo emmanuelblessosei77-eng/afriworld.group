@@ -209,10 +209,9 @@ export function PortfolioGallery({ preview = false }: { preview?: boolean }) {
                 key={`${item.src}-${item.title}`}
                 type="button"
                 className="gallery-item col-12 col-sm-6 col-lg-4"
-                layout
-                initial={reduceMotion ? false : { opacity: 0, x: 16 }}
-                animate={{ opacity: 1, x: 0 }}
-                exit={reduceMotion ? { opacity: 0 } : { opacity: 0, x: -16 }}
+                initial={reduceMotion ? false : { opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
                 transition={{ duration: reduceMotion ? 0 : 0.28 }}
                 onClick={() => setSelected(item)}
                 aria-label={`View image: ${item.title}`}

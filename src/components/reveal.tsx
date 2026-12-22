@@ -7,7 +7,6 @@ export function Reveal({
   children,
   className,
   delay = 0,
-  direction = "left",
 }: {
   children: ReactNode;
   className?: string;
@@ -19,8 +18,8 @@ export function Reveal({
   return (
     <motion.div
       className={className}
-      initial={reduceMotion ? false : { opacity: 0, x: direction === "left" ? -24 : 24 }}
-      whileInView={{ opacity: 1, x: 0 }}
+      initial={reduceMotion ? false : { opacity: 0, y: 10 }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.16 }}
       transition={{ duration: reduceMotion ? 0 : 0.6, delay, ease: [0.22, 1, 0.36, 1] }}
     >

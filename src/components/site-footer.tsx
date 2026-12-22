@@ -29,8 +29,8 @@ export function SiteFooter() {
           <a href="tel:+971582761810">
             <Phone size={15} aria-hidden="true" /> +971 58 276 1810
           </a>
-          <a href="mailto:babeprince88@gmail.com">
-            <Mail size={15} aria-hidden="true" /> babeprince88@gmail.com
+          <a href="mailto:info@afriworld.group">
+            <Mail size={15} aria-hidden="true" /> info@afriworld.group
           </a>
           <span>
             <MapPin size={15} aria-hidden="true" /> Head office · Dubai, UAE

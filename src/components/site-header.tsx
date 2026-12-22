@@ -25,7 +25,7 @@ export function SiteHeader() {
       <div className="topline">
         <div className="container-xl shell topline-inner">
           <span>Dubai · Africa · Global markets</span>
-          <a href="mailto:babeprince88@gmail.com">
+          <a href="mailto:info@afriworld.group">
             Independent advice. Enduring partnerships.
             <ArrowUpRight size={13} aria-hidden="true" />
           </a>

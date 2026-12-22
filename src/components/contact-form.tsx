@@ -19,7 +19,7 @@ export function ContactForm() {
       String(formData.get("message") || ""),
     ].join("\n");
     const subject = encodeURIComponent(`GATAG enquiry — ${formData.get("name")}`);
-    window.location.href = `mailto:babeprince88@gmail.com?subject=${subject}&body=${encodeURIComponent(details)}`;
+    window.location.href = `mailto:info@afriworld.group?subject=${subject}&body=${encodeURIComponent(details)}`;
     setSent(true);
   }
 
