@@ -206,7 +206,7 @@ export function PortfolioGallery({ preview = false }: { preview?: boolean }) {
           <AnimatePresence mode="popLayout">
             {displayedItems.map((item) => (
               <motion.button
-                key={item.src}
+                key={`${item.src}-${item.title}`}
                 type="button"
                 className="gallery-item col-12 col-sm-6 col-lg-4"
                 layout

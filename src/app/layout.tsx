@@ -6,13 +6,18 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "GATAG | Connecting the World Through Trade",
+    default: "Global AfriWorld Trade Advisory Group (GATAG)",
     template: "%s | GATAG",
   },
   description:
     "Global AfriWorld Trade Advisory Group connects businesses, investors and institutions across Africa, the Middle East and global markets.",
+  icons: {
+    icon: "/icon.png",
+    shortcut: "/icon.png",
+    apple: "/icon.png",
+  },
   openGraph: {
-    title: "GATAG | Connecting the World Through Trade",
+    title: "Global AfriWorld Trade Advisory Group (GATAG)",
     description:
       "Trade, investment and business advisory from Dubai to the world.",
     type: "website",

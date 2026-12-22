@@ -29,8 +29,22 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+## Deploy on Hostinger
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This is a Next.js Node.js application. It must be hosted on a Hostinger plan that supports Node.js or on a VPS; a plain static website plan is not sufficient.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Push the project to a GitHub repository.
+2. In Hostinger, open **Websites > Manage > Domains** and point the domain to the correct website.
+3. For Hostinger Web or Cloud Hosting, open **Advanced > Node.js** (or **Websites > Manage > Deployments**), create a Node.js application, and connect the GitHub repository.
+4. Set the Node.js version to 22 or later.
+5. Set the application root to the repository folder and the startup command to `npm run start -- --hostname 0.0.0.0 --port 3000`.
+6. Set the build command to `npm run build`, the install command to `npm install`, and the application port to `3000`.
+7. Deploy and enable HTTPS from Hostinger's SSL settings.
+
+For Hostinger VPS hosting, upload the repository and run:
+
+```bash
+npm install
+npm run build
+npm run start -- --hostname 0.0.0.0 --port 3000
+```
