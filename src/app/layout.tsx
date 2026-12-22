@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import "bootstrap/dist/css/bootstrap.min.css";
@@ -22,6 +22,12 @@ export const metadata: Metadata = {
       "Trade, investment and business advisory from Dubai to the world.",
     type: "website",
   },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
 };
 
 const organizationStructuredData = {
