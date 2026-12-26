@@ -29,6 +29,48 @@ export default function GalleryPage() {
           </div>
         </div>
       </section>
+      <section className="gallery-context-section section">
+        <div className="container-xl shell gallery-context-grid">
+          <div>
+            <div className="eyebrow"><span className="eyebrow-rule" /> Diplomacy & Global Relations</div>
+            <h2>Diplomatic engagements <em>& business events.</em></h2>
+          </div>
+          <p>
+            GATAG and GATAC engage leaders, institutions and business
+            representatives through official meetings, international visits,
+            trade dialogue and professional networking. These engagements
+            strengthen partnerships, encourage investment and support practical
+            cooperation across Africa and global markets.
+          </p>
+        </div>
+      </section>
+      <section className="cocktail-events-section section">
+        <div className="container-xl shell cocktail-events-grid">
+          <div className="cocktail-events-copy">
+            <div className="eyebrow"><span className="eyebrow-rule" /> Business Safari</div>
+            <h2>Business <em>Safari.</em></h2>
+            <p>
+              Business Safari brings people, businesses and opportunities
+              together across borders.
+            </p>
+            <p>
+              Through executive networking, dignitary engagement and practical
+              introductions, the programme creates lasting connections between
+              Africa, the Middle East and global markets.
+            </p>
+          </div>
+          <div className="cocktail-events-media">
+            <video
+              className="cocktail-event-video"
+              src="/media/business-safari-whatsapp.mp4"
+              controls
+              playsInline
+              preload="metadata"
+              aria-label="Highlights of the Business Safari"
+            />
+          </div>
+        </div>
+      </section>
       <PortfolioGallery />
     </main>
   );

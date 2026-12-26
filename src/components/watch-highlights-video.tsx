@@ -11,9 +11,7 @@ export function WatchHighlightsVideo() {
       <video
         className="highlights-video"
         src="/videos/gatag-business-story.mp4"
-        autoPlay={!reduceMotion}
-        muted
-        loop
+        autoPlay={false}
         controls
         playsInline
         preload={reduceMotion ? "auto" : "metadata"}

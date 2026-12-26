@@ -164,8 +164,7 @@ export default function AboutPage() {
       <section className="leadership-section">
         <div className="container-xl shell">
           <div className="leadership-heading">
-            <div className="eyebrow eyebrow-light"><span className="eyebrow-rule" /> Leadership</div>
-            <h2>People behind <em>the purpose.</em></h2>
+            <h2>Management <em>team.</em></h2>
             <p>Meet the executive team guiding GATAG&apos;s regional trade and advisory work.</p>
           </div>
           <div className="leadership-grid">
@@ -180,8 +179,8 @@ export default function AboutPage() {
                 />
               </div>
               <div className="leadership-copy">
+                <h3><strong>Dr. Dominic <em>Oduro-Antwi</em></strong></h3>
                 <span className="leadership-role">President</span>
-                <h3>Dr. Dominic <em>Oduro-Antwi</em></h3>
                 <p>
                   Dr. Oduro-Antwi leads GATAG&apos;s work to foster stronger
                   commercial connections and practical partnerships between
@@ -196,18 +195,18 @@ export default function AboutPage() {
             <article className="leadership-card">
               <div className="leadership-portrait">
                 <Image
-                  src="/images/amina-portrait-user.png"
-                  alt="Dr. Amina, Chief Operating Officer of GATAG"
+                  src="/images/amina-konate-portrait.jpg"
+                  alt="Dr. Amina Konate, Chief Operating Officer of GATAG"
                   fill
                   sizes="(max-width: 760px) 40vw, 200px"
                   className="cover-image"
                 />
               </div>
               <div className="leadership-copy">
+                <h3><strong>Dr. Amina <em>Konate</em></strong></h3>
                 <span className="leadership-role">Chief Operating Officer</span>
-                <h3>Dr. Amina</h3>
                 <p>
-                  Dr. Amina leads GATAG&apos;s business operations and the
+                  Dr. Amina Konate leads GATAG&apos;s business operations and the
                   coordination that helps clients and partners move from
                   conversation to action.
                 </p>

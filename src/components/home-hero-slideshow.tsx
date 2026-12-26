@@ -36,7 +36,11 @@ export function HomeHeroSlideshow() {
     return () => window.clearInterval(timer);
   }, [reduceMotion]);
 
-  const slide = slides[activeSlide];
+  const safeActiveSlide =
+    Number.isInteger(activeSlide) && activeSlide >= 0 && activeSlide < slides.length
+      ? activeSlide
+      : 0;
+  const slide = slides[safeActiveSlide];
 
   return (
     <div className="hero-slideshow" aria-label="GATAG trade and business imagery">

@@ -22,6 +22,7 @@ export function SiteFooter() {
           <Link href="/services">Our services</Link>
           <Link href="/partnerships">GATAC & partnerships</Link>
           <Link href="/gallery">Gallery</Link>
+          <Link href="/news">News & publications</Link>
           <Link href="/contact">Contact</Link>
         </div>
         <div className="footer-column footer-contact">
